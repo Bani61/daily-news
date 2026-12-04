@@ -1,0 +1,109 @@
+{
+  "title": "每日信息早报",
+  "outputDir": "%USERPROFILE%\\Documents\\DailyBrief",
+  "maxItemsPerSource": 5,
+  "rss": [
+    {
+      "name": "IT之家",
+      "url": "https://www.ithome.com/rss/",
+      "exclude": "giveaway|红包|抽奖"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://hnrss.org/frontpage"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/rss/top/science.xml"
+    }
+  ],
+  "pages": [
+    {
+      "name": "学院通知",
+      "url": "https://example.edu.cn/tzgg.htm",
+      "include": "/tzgg/|info/|article|news|content",
+      "exclude": "首页|更多|English|返回"
+    },
+    {
+      "name": "教务通知",
+      "url": "https://jwc.example.edu.cn/index/tzgg.htm",
+      "include": "/info/|/content/|/tzgg/",
+      "exclude": "首页|更多|English|上一页|下一页"
+    }
+  ],
+  "interests": [
+    {
+      "level": "P0",
+      "patterns": "报名|截止|选拔|资格|名额|公示名单",
+      "what": "有一个带时间窗口的动作，过期就没了。",
+      "why": "这类信息只对期限内的人有效，晚一天价值归零。",
+      "todo": "今天点开原文，把截止时间和所需材料记进日历。"
+    },
+    {
+      "level": "P1",
+      "patterns": "竞赛|大赛|挑战杯|数学建模|创新创业|项目申报",
+      "what": "一个可以堆作品/经历的入口。",
+      "why": "结果未必重要，过程材料能在后面反复复用。",
+      "todo": "判断要不要报名，先看是否需要组队和指导老师。"
+    },
+    {
+      "level": "P2",
+      "patterns": "讲座|报告|论坛|沙龙|开放日",
+      "what": "一场可以旁听的活动。",
+      "why": "听一次的成本很低，往往能换到一个具体的人或方向。",
+      "todo": "看时间是否冲突，冲突就归档不留。"
+    },
+    {
+      "level": "P2",
+      "patterns": "选课|调课|停课|考试|成绩|学籍|培养方案",
+      "what": "教学安排变动，影响本周时间表。",
+      "why": "不改你的竞争力，但会挤掉你的整块时间。",
+      "todo": "顺手同步到日历，其余不用深读。"
+    }
+  ],
+  "techTags": [
+    {
+      "label": "AI 模型与产品",
+      "patterns": "AI|大模型|LLM|GPT|Gemini|Claude|智能体|agent|inference|OpenAI|Anthropic",
+      "note": "机制清楚、有对比、有「为什么」的话题，最适合做科普选题。"
+    },
+    {
+      "label": "芯片与硬件",
+      "patterns": "芯片|处理器|GPU|制程|光刻|CPU|英伟达|台积电|semiconductor|chip",
+      "note": "硬件题材视觉化强，适合「讲清一个装置」的拆解型内容。"
+    },
+    {
+      "label": "工程与安全",
+      "patterns": "漏洞|安全|攻击|泄露|CVE|开源|内核|加密|security|vulnerab|exploit|breach|cryptograph",
+      "note": "讲「谁的系统出了事、根因是什么」，比讲结论更耐看。"
+    },
+    {
+      "label": "前沿科学",
+      "patterns": "量子|核聚变|航天|探测|天文|物理|生物|基因|quantum|fusion|space|gene|protein",
+      "note": "文不论文先看有没有发现，重点把「从看不懂到看懂了」讲清楚。"
+    },
+    {
+      "label": "产业与商业",
+      "patterns": "融资|收购|上市|裁员|离职|营收|商业化|起诉|罚款|startup|funding|acquire|IPO|layoff|revenue|lawsuit",
+      "note": "门槛低、故事性强，适合做「公司为什么会这样」的解释型内容。"
+    }
+  ],
+  "actions": [
+    { "level": "P0", "text": "把今天新增的截止类事项逐条记进日历", "cost": "15 分钟" },
+    { "level": "P1", "text": "挑 1 条竞赛/项目类信息，判断是否值得投一份材料", "cost": "20 分钟" },
+    { "level": "P2", "text": "从科技板块挑 1 个话题，写 3 句选题笔记", "cost": "10 分钟" }
+  ],
+  "email": {
+    "enabled": false,
+    "host": "smtp.example.com",
+    "port": 465,
+    "user": "you@example.com",
+    "fromName": "早报机器人",
+    "keyFile": "C:\\path\\to\\smtp-auth-code.txt",
+    "to": ["someone@example.com"]
+  }
+}
