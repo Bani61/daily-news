@@ -1,0 +1,10 @@
+# 输出与状态
+output/
+_out/
+*.pdf
+*.html
+
+# 本地配置与密钥
+config.json
+*key*
+.smtp-auth*
